@@ -323,7 +323,7 @@ Note: The original [repository](https://github.com/MiGoller/ioBroker.life360) is
 ## Changelog
 
 ### **WORK IN PROGRESS**
-- (skvarel) Tracker map design: optional datapoints for page background, header background and header divider (theme switching, e.g. inventwo widgets)
+- (skvarel) Tracker map design: optional datapoints for page background, header background and header divider (theme switching, e.g. inventwo widgets; accepts hex and rgb/rgba)
 
 ### 1.12.1 (2026-11-26)
 - (skvarel) Add HTTPS request timeouts and recover from hung polls after network interruptions; set info.connection false after repeated poll failures (#51)

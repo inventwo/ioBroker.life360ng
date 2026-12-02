@@ -18,7 +18,7 @@ Steuert das allgemeine Aussehen aller Tracker-Karten.
 | Seitenhintergrund | Hintergrundfarbe der Kartenseite (oder aus Datenpunkt, z.B. für Theme-Wechsel) |
 | Header-Hintergrund | Hintergrundfarbe der Kopfleiste (oder aus Datenpunkt) |
 | Header-Trennlinie | Farbe der Trennlinie unterhalb der Kopfleiste (oder aus Datenpunkt) |
-| … aus Datenpunkt | Checkbox: Farbe aus einem ioBroker-State mit Hex-Wert (z.B. `#1a1a2e`) lesen; Änderungen aktualisieren die Karten automatisch |
+| … aus Datenpunkt | Checkbox: Farbe aus einem ioBroker-State lesen (`#1a1a2e` oder `rgb(30,46,36)`); Änderungen aktualisieren die Karten automatisch |
 | Linienbreite (px) | Breite der Routenlinie in Pixeln (1–10) |
 | Deckkraft Route | Transparenz der Routenlinie (0.0 = unsichtbar, 1.0 = voll sichtbar) |
 | Deckkraft Marker | Transparenz des Positionsmarkers (0.0 = unsichtbar, 1.0 = voll sichtbar) |
