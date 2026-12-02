@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "life360ng",
-    "version": "1.12.1",
+    "version": "1.13.0",
     "news": {
+      "1.13.0": {
+        "en": "Tracker map design: optional datapoints for page background, header background and header divider (theme switching, e.g. inventwo widgets; accepts hex and rgb/rgba)",
+        "de": "Tracker-Kartendesign: optionale Datenpunkte für Seitenhintergrund und Kopfteiler (Theme-Wechsel, z. B. Inventwo Widgets; akzeptiert HEX und RGB/RGBA)",
+        "ru": "Дизайн карты трекера: дополнительные точки данных для фона страницы, фона заголовка и разделителя заголовков (переключение тем, например, виджеты inventwo; принимаются шестнадцатеричные коды и rgb/rgba)",
+        "pt": "Design do mapa Tracker: pontos de dados opcionais para fundo de página, cabeçalho e divisor (troca de tema, por exemplo, inventa dois widgets; aceita hexadecimal e rgb/rgba)",
+        "nl": "Ontwerp van de trackerkaart: optionele datapunten voor pagina-achtergrond, koptekstachtergrond en koptekstverdeler (schakelen tussen thema's, bijv. inventwo widgets; accepteert hex en rgb/rgba)",
+        "fr": "Design de carte Tracker : points de données optionnels pour le fond de page, l'en-tête et le séparateur d'en-tête (changement de thème, par exemple, widgets inventwo ; accepte les hexadécimaux et RGB/rgba)",
+        "it": "Design della mappa tracker: punti dati opzionali per sfondo pagina, sfondo e divisore (cambio tema, ad es. widget inventwo; accetta hex e rgb/rgba)",
+        "es": "Diseño de mapa rastreador: puntos de datos opcionales para el fondo de la página, el fondo de la cabecera y el divisor de cabeceras (cambio de tema, por ejemplo, inventwo widgets; acepta hex y rgb/rgba)",
+        "pl": "Projekt mapy śledzenia: opcjonalne punkty danych dla tła strony, tła nagłówka i dzielnika nagłówka (przełączanie motywu, np. widżety inventwo; akceptuje hex i rgb/rgba)",
+        "uk": "Дизайн карти трекера: додаткові точки даних для фону сторінки, фону заголовка та розділювача заголовків (перемикання тем, наприклад, віджети inventwo; приймає hex та rgb/rgba)",
+        "zh-cn": "跟踪器地图设计：页面背景、标题背景和标题分隔符的可选数据点（主题切换，例如 inventwo 小部件；接受十六进制和 rgb/rgba）"
+      },
       "1.12.1": {
         "en": "Add HTTPS request timeouts and recover from hung polls after network interruptions; set info.connection false after repeated poll failures (#51)",
         "de": "HTTPS-Abfrage-Timeouts hinzufügen und nach Netzausfällen hängen; info.connection nach wiederholten Abfragefehlern auf falsch setzen (#51)",
@@ -80,19 +93,6 @@
         "pl": "Użyj nagłówków Retry-After (i log RateLimit) z odpowiedzi Cloudflare 429, aby wybrać opóźnienie cofania zamiast stałego 10 minut\nZaktualizowano zależność @iobroker /testing z 6.2.2 do 6.3.0",
         "uk": "Використовуйте Retry-After (і заголовки RateLimit) із відповідей Cloudflare 429, щоб вибрати затримку зворотного відходу замість фіксованих 10 хвилин\nОновлено залежність @iobroker /тестування з 6.2.2 до 6.3.0",
         "zh-cn": "使用 Cloudflare 429 响应中的 Retry-After（和日志 RateLimit 标头）来选择退避延迟，而不是固定的 10 分钟\n将 @iobroker /testing 依赖项从 6.2.2 更新到 6.3.0"
-      },
-      "1.11.5": {
-        "en": "Handle Cloudflare HTTP 429 / error 1015 rate limits: stop immediate retries, abort the current poll cycle, and delay the next poll by 10 minutes",
-        "de": "Cloudflare HTTP 429/error 1015 Ratenlimits behandeln: Stoppt sofortige Wiederholungen, Abbruch und nächste Umfrage um 10 Minuten verzögert",
-        "ru": "Обработайте ограничения скорости Cloudflare HTTP 429/error 1015: остановите немедленные повторные попытки, прервите текущий цикл опроса и отложите следующий опрос на 10 минут",
-        "pt": "Gerencie os limites de taxa HTTP 429/error 1015 da Cloudflare: pare de tentar, aborte o ciclo atual e adie a próxima em 10 minutos",
-        "nl": "Omgaan met de snelheidslimieten van Cloudflare HTTP 429/error 1015: stop onmiddellijke nieuwe pogingen, breek de huidige peilingscyclus af en stel de volgende peiling met 10 minuten uit",
-        "fr": "Gérez les limites de débit HTTP 429/erreur 1015 de Cloudflare : arrêtez les nouvelles tentatives, annulez le cycle de sondage en cours et retardez le suivant de 10 minutes",
-        "it": "Gestire i limiti HTTP 429/error 1015 di Cloudflare: interrompe i tentativi immediati, interrompe il ciclo di sondaggi e ritarda il prossimo di 10 minuti",
-        "es": "Gestione los límites de velocidad HTTP 429 de Cloudflare: detener los reintentos inmediatos, anular el ciclo de sondeo actual y retrasar 10 minutos el siguiente",
-        "pl": "Obsługa limitów szybkości Cloudflare HTTP 429/błąd 1015: zatrzymaj natychmiastowe ponowne próby, przerwaj bieżący cykl ankiety i opóźnij następną ankietę o 10 minut",
-        "uk": "Обробка обмежень швидкості Cloudflare HTTP 429/ помилка 1015: зупиніть негайні повторні спроби, перервіть поточний цикл опитування та затримайте наступне опитування на 10 хвилин",
-        "zh-cn": "处理 Cloudflare HTTP 429/error 1015 速率限制：停止立即重试，中止当前轮询周期，并将下一次轮询延迟 10 分钟"
       }
     },
     "titleLang": {
