@@ -614,9 +614,21 @@
                             "hidden": "data.tracker_color_page_bg_from_dp",
                             "xs": 12,
                             "sm": 6,
-                            "md": 4,
-                            "lg": 4,
-                            "xl": 4
+                            "md": 6,
+                            "lg": 6,
+                            "xl": 6
+                        },
+                        "tracker_color_page_bg_dp": {
+                            "type": "objectId",
+                            "label": "tracker_color_page_bg_dp",
+                            "help": "tracker_color_dp_help",
+                            "newLine": true,
+                            "hidden": "!data.tracker_color_page_bg_from_dp",
+                            "xs": 12,
+                            "sm": 6,
+                            "md": 6,
+                            "lg": 6,
+                            "xl": 6
                         },
                         "tracker_color_page_bg_from_dp": {
                             "type": "checkbox",
@@ -624,20 +636,9 @@
                             "help": "tracker_color_from_dp_help",
                             "xs": 12,
                             "sm": 6,
-                            "md": 4,
-                            "lg": 4,
-                            "xl": 4
-                        },
-                        "tracker_color_page_bg_dp": {
-                            "type": "objectId",
-                            "label": "tracker_color_page_bg_dp",
-                            "help": "tracker_color_dp_help",
-                            "hidden": "!data.tracker_color_page_bg_from_dp",
-                            "xs": 12,
-                            "sm": 12,
-                            "md": 4,
-                            "lg": 4,
-                            "xl": 4
+                            "md": 6,
+                            "lg": 6,
+                            "xl": 6
                         },
                         "tracker_color_header_bg": {
                             "type": "color",
@@ -647,9 +648,21 @@
                             "hidden": "data.tracker_color_header_bg_from_dp",
                             "xs": 12,
                             "sm": 6,
-                            "md": 4,
-                            "lg": 4,
-                            "xl": 4
+                            "md": 6,
+                            "lg": 6,
+                            "xl": 6
+                        },
+                        "tracker_color_header_bg_dp": {
+                            "type": "objectId",
+                            "label": "tracker_color_header_bg_dp",
+                            "help": "tracker_color_dp_help",
+                            "newLine": true,
+                            "hidden": "!data.tracker_color_header_bg_from_dp",
+                            "xs": 12,
+                            "sm": 6,
+                            "md": 6,
+                            "lg": 6,
+                            "xl": 6
                         },
                         "tracker_color_header_bg_from_dp": {
                             "type": "checkbox",
@@ -657,20 +670,9 @@
                             "help": "tracker_color_from_dp_help",
                             "xs": 12,
                             "sm": 6,
-                            "md": 4,
-                            "lg": 4,
-                            "xl": 4
-                        },
-                        "tracker_color_header_bg_dp": {
-                            "type": "objectId",
-                            "label": "tracker_color_header_bg_dp",
-                            "help": "tracker_color_dp_help",
-                            "hidden": "!data.tracker_color_header_bg_from_dp",
-                            "xs": 12,
-                            "sm": 12,
-                            "md": 4,
-                            "lg": 4,
-                            "xl": 4
+                            "md": 6,
+                            "lg": 6,
+                            "xl": 6
                         },
                         "tracker_color_header_border": {
                             "type": "color",
@@ -680,9 +682,21 @@
                             "hidden": "data.tracker_color_header_border_from_dp",
                             "xs": 12,
                             "sm": 6,
-                            "md": 4,
-                            "lg": 4,
-                            "xl": 4
+                            "md": 6,
+                            "lg": 6,
+                            "xl": 6
+                        },
+                        "tracker_color_header_border_dp": {
+                            "type": "objectId",
+                            "label": "tracker_color_header_border_dp",
+                            "help": "tracker_color_dp_help",
+                            "newLine": true,
+                            "hidden": "!data.tracker_color_header_border_from_dp",
+                            "xs": 12,
+                            "sm": 6,
+                            "md": 6,
+                            "lg": 6,
+                            "xl": 6
                         },
                         "tracker_color_header_border_from_dp": {
                             "type": "checkbox",
@@ -690,20 +704,9 @@
                             "help": "tracker_color_from_dp_help",
                             "xs": 12,
                             "sm": 6,
-                            "md": 4,
-                            "lg": 4,
-                            "xl": 4
-                        },
-                        "tracker_color_header_border_dp": {
-                            "type": "objectId",
-                            "label": "tracker_color_header_border_dp",
-                            "help": "tracker_color_dp_help",
-                            "hidden": "!data.tracker_color_header_border_from_dp",
-                            "xs": 12,
-                            "sm": 12,
-                            "md": 4,
-                            "lg": 4,
-                            "xl": 4
+                            "md": 6,
+                            "lg": 6,
+                            "xl": 6
                         },
                         "tracker_route_weight": {
                             "type": "number",
