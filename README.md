@@ -161,6 +161,7 @@ where `<id>` is the member's Life360 UUID.
 | `people.<id>.longitude` | value.gps.longitude | Current longitude |
 | `people.<id>.status` | text | Connection status (e.g. `Ok`) |
 | `people.<id>.timestamp` | date | Timestamp of last data update |
+| `people.<id>.unreachable` | indicator.maintenance.unreach | App is not reachable (inverse of `isConnected`) |
 | `people.<id>.urlMap` | text.url | OpenStreetMap link to current position |
 | `people.<id>.urlMapIframe` | text.url | Google Maps embeddable URL |
 | `people.<id>.urlMapOsmIframe` | text.url | OpenStreetMap embeddable URL (iFrame) |
@@ -321,6 +322,14 @@ This repository contains optimizations and further development.<br>
 Note: The original [repository](https://github.com/MiGoller/ioBroker.life360) is archived and no longer maintained.
 
 ## Changelog
+
+<!--
+    ### **WORK IN PROGRESS**
+-->
+
+### **WORK IN PROGRESS**
+- (skvarel) Add `people.<id>.unreachable` (role `indicator.maintenance.unreach`, inverse of `isConnected`) for typedetector/vis/iot compatibility (#55)
+
 ### 1.13.0 (2026-12-02)
 - (skvarel) Tracker map design: optional datapoints for page background, header background and header divider (theme switching, e.g. inventwo widgets; accepts hex and rgb/rgba)
 
