@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "life360ng",
-    "version": "1.13.0",
+    "version": "1.14.0",
     "news": {
+      "1.14.0": {
+        "en": "Add `people.<id>.unreachable` (role `indicator.maintenance.unreach`, inverse of `isConnected`) for typedetector/vis/iot compatibility (#55)",
+        "de": "Leute hinzufügen. <id>.unreachable` (Rolle `indicator.maintenance.unreach`, invers zu `isConnected`) für Typedetector/Vis/IoT-Kompatibilität (#55)",
+        "ru": "Добавьте «людей». <id>.unreachable` (роль `indicator.maintenance.unreach`, обратная роли `IsConnected`) для обеспечения совместимости с детекторами типов и Интернетом вещей (#55)",
+        "pt": "Some “gente”. <id>.unreachable` (role `indicator.maintenance.unreach`, inverso de `isConnected`) para compatibilidade tipodetector/vis/iot (#55)",
+        "nl": "Voeg „mensen” toe. <id>.unreachable` (rol `indicator.maintenance.unreach`, omgekeerd van `IsConnected`) voor compatibiliteit met typedetector/vis/iot (#55)",
+        "fr": "Ajoutez « gens ». <id>.unreachable (rôle indicator.maintenance.unreach, inverse de IsConnected) pour la compatibilité TypeDetector/Vis/IoT (#55)",
+        "it": "Aggiunga «gente» <id>.unreachable` (ruolo `indicator.maintenance.unreach`, inverso di `isConnected`) per compatibilità typedetector/vis/iot (#55)",
+        "es": "Añada gente. <id>.unreachable` (rol `indicator.maintenance.unreach`, inverso de `isConnected`) para compatibilidad con tipos/vis/iot (#55)",
+        "pl": "Dodaj `ludzie. <id>.unreachable` (rola `indicator.mantenance.unreach`, odwrotna od `isConnected`) dla kompatybilności typedetektor/vis/iot (#55)",
+        "uk": "Додайте `людей. <id>.unreachable` (роль `індикатора.обслуговування.unreach`, обернена до `IsConnected`) для сумісності типового тектора/vis/iot (#55)",
+        "zh-cn": "添加 “人物”。<id>.unreachable`（角色 `indicator.maintenance.unreach`，与 `isConnected` 相反），以实现类型检测器/可视/物联网兼容性 (#55)"
+      },
       "1.13.0": {
         "en": "Tracker map design: optional datapoints for page background, header background and header divider (theme switching, e.g. inventwo widgets; accepts hex and rgb/rgba)",
         "de": "Tracker-Kartendesign: optionale Datenpunkte für Seitenhintergrund und Kopfteiler (Theme-Wechsel, z. B. Inventwo Widgets; akzeptiert HEX und RGB/RGBA)",
@@ -80,19 +93,6 @@
         "pl": "Zignoruj wartości Cloudflare Retry-After poniżej 60 sekund (w tym 0) i zamiast tego użyj domyślnego 10-minutowego backoff, aby uniknąć szybkich ponownych ankiet, które przedłużają blok limitu szybkości",
         "uk": "Ігноруйте значення Cloudflare Retry-After нижче 60 секунд (включаючи 0) і замість цього використовуйте 10-хвилинну відставку за замовчуванням, щоб уникнути швидких повторних опитувань, які розширюють блок обмеження швидкості",
         "zh-cn": "忽略低于 60 秒（包括 0）的 Cloudflare Retry-After 值，改用默认的 10 分钟退避值，以避免快速重新轮询会延长速率限制区块"
-      },
-      "1.11.6": {
-        "en": "Use Retry-After (and log RateLimit headers) from Cloudflare 429 responses to choose the backoff delay instead of a fixed 10 minutes\nUpdated @iobroker/testing dependency from 6.2.2 to 6.3.0",
-        "de": "Wählen Sie Retry-After (und logge RateLimit Header) aus Cloudflare 429 Responses statt fester 10 Minuten\n@iobroker /testing-Abhängigkeit von 6.2.2 auf 6.3.0 aktualisiert",
-        "ru": "Используйте Retry-After (и заголовки log RateLimit) из ответов Cloudflare 429, чтобы выбрать задержку отключения вместо фиксированных 10 минут\nОбновлена зависимость @iobroker /testing с 6.2.2 до 6.3.0",
-        "pt": "Use os cabeçalhos Retry-After (e log RateLimit) das respostas da Cloudflare 429 para recuar em vez de 10 minutos fixos\nAtualizou a dependência @iobroker /testing de 6.2.2 a 6.3.0",
-        "nl": "Gebruik Retry-After (en log RateLimit-headers) van Cloudflare 429 responses om de backoff-vertraging te kiezen in plaats van een vaste 10 minuten\n@iobroker /testafhankelijkheid bijgewerkt van 6.2.2 naar 6.3.0",
-        "fr": "Utilisez les en-têtes Retry-After (et log RateLimit) des 429 réponses de Cloudflare pour choisir le délai de réponse au lieu de 10 minutes\nMise à jour de la dépendance @iobroker /testing de 6.2.2 à 6.3.0",
-        "it": "Usa Retry-After (e log RateLimit header) di Cloudflare 429 per scegliere il ritardo di backoff invece di 10 minuti\nDipendenza @iobroker /testing aggiornata da 6.2.2 a 6.3.0",
-        "es": "Utilice Retry-After (y los encabezados Log RateLimit) de Cloudflare 429 respuestas para elegir el retraso en lugar de 10 minutos fijo\nSe actualizó la dependencia @iobroker /testing de 6.2.2 a 6.3.0",
-        "pl": "Użyj nagłówków Retry-After (i log RateLimit) z odpowiedzi Cloudflare 429, aby wybrać opóźnienie cofania zamiast stałego 10 minut\nZaktualizowano zależność @iobroker /testing z 6.2.2 do 6.3.0",
-        "uk": "Використовуйте Retry-After (і заголовки RateLimit) із відповідей Cloudflare 429, щоб вибрати затримку зворотного відходу замість фіксованих 10 хвилин\nОновлено залежність @iobroker /тестування з 6.2.2 до 6.3.0",
-        "zh-cn": "使用 Cloudflare 429 响应中的 Retry-After（和日志 RateLimit 标头）来选择退避延迟，而不是固定的 10 分钟\n将 @iobroker /testing 依赖项从 6.2.2 更新到 6.3.0"
       }
     },
     "titleLang": {
