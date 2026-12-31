@@ -349,7 +349,7 @@ Note: The original [repository](https://github.com/MiGoller/ioBroker.life360) is
 
 MIT License
 
-Copyright (c) 2026 skvarel <sk@inventwo.com>
+Copyright (c) 2026-2027 skvarel <sk@inventwo.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
