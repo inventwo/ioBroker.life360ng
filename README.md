@@ -326,6 +326,9 @@ Note: The original [repository](https://github.com/MiGoller/ioBroker.life360) is
 <!--
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Modified copyright year
+
 ### 1.14.0 (2026-12-14)
 - (skvarel) Add `people.<id>.unreachable` (role `indicator.maintenance.unreach`, inverse of `isConnected`) for typedetector/vis/iot compatibility (#55)
 
@@ -349,7 +352,7 @@ Note: The original [repository](https://github.com/MiGoller/ioBroker.life360) is
 
 MIT License
 
-Copyright (c) 2026 skvarel <sk@inventwo.com>
+Copyright (c) 2027 skvarel <sk@inventwo.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
